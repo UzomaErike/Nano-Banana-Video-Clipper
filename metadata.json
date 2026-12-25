@@ -1,0 +1,6 @@
+{
+  "name": "TrimDeck",
+  "description": "Cut and export precise MP4 clips from YouTube links, direct video URLs, or local video files with frame-accurate timeline controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
